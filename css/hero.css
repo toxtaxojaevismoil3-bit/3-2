@@ -1,0 +1,63 @@
+.her-wrapper {
+    padding-top: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero-item {
+    font-family: Rubik;
+    font-weight: 500;
+    font-size: 66px;
+
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+    color: var(--Jaska);
+}
+
+.hero-box {
+
+    width: 530px;
+}
+
+.hero-span {
+    font-family: Rubik;
+    font-weight: 500;
+    font-size: 66px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+    color: var(--satoor);
+
+}
+
+.hero-text {
+    padding: 40px 0;
+    font-family: Rubik;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+    color: var(--Jaska);
+}
+
+.hero-btn {
+    width: 163px;
+    background-color: var(--satoor);
+    color: #fff;
+    padding: 12px 0;
+    border: none;
+    font-family: Rubik;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.hello{
+    background-color: red;
+}

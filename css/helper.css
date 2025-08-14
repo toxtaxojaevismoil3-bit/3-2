@@ -1,0 +1,53 @@
+.helperota{
+    padding-top: 124px;
+    display: flex;
+    justify-content: space-between;
+}
+.helperfarzand{
+    padding-top: 114px;
+    width: 449px;
+    display: flex;
+    flex-direction: column;
+    gap: 118px;
+}
+.helperh2{
+    width: 384px;
+    font-family: Rubik;
+font-weight: 500;
+font-size: 36px;
+line-height: 50px; 
+letter-spacing: 0%; 
+text-transform: capitalize; 
+    color: var(--Jaska);
+}
+.helperh2 > span{
+    font-family: Rubik;
+font-weight: 500;
+font-size: 36px;
+line-height: 50px;
+letter-spacing: 0%;
+text-transform: capitalize;
+    color: var(--satoor);
+}
+.helperp{
+    font-family: Rubik;
+    font-weight: 400;
+    font-size: 20px;    
+    line-height: 30px;
+    letter-spacing: 0%;
+    width: 449px;
+   color: var(--Jaska);
+   opacity: 0.9;
+}
+.helperbtn{
+width: 176px;
+height: 58px;
+border-top-left-radius: 30px;
+border-top-right-radius: 30px;
+border-bottom-right-radius: 1px;
+border-bottom-left-radius: 30px;
+font-size: 20px;
+color: white;
+background-color: var(--satoor);
+border: none;
+}

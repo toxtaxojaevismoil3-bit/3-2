@@ -1,0 +1,56 @@
+.footer{
+    padding-top: 110px;
+    padding-bottom: 197px;
+}
+.footota{
+    width: 1170px;
+    padding-top: 110px;
+    background-color: var(--satoor);
+    height: 312px;
+    border-radius: 20px; 
+    padding: 59px 0;
+}
+.footh1{
+    font-family: Rubik;
+font-weight: 500;
+font-size: 40px;
+line-height: 100%;
+text-align: center;
+color: white;
+margin-bottom: 72px;
+}
+.footli{
+    margin: 0 auto;
+    width: 839px;
+    height: 78px;
+    border-radius: 70px;
+    background-color: white;
+    display: flex;
+    gap: 3px;
+    align-items: center;
+}
+.footinp{
+    outline: none;
+    color: var(--Jaska);
+    padding: 24px 43px;
+    width: 839px;
+    height: 78px;
+    border-radius: 70px;
+    border: none;
+    background-color: white;
+}
+.footbtn{
+    position: absolute;
+    right: 339px;
+    width: 191px;
+height: 58px;
+border-radius: 70px;
+border: 1px solid black;
+background-color: var(--satoor);
+color: white;
+font-family: Rubik;
+font-weight: 500;
+font-size: 20px;
+text-align: center;
+
+}

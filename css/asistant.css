@@ -1,0 +1,62 @@
+.asish2{
+    padding-top: 44px;
+    text-align: center;
+    font-family: Rubik;
+font-weight: 500;
+font-size: 36px;
+line-height: 30px;
+letter-spacing: 0%;
+text-transform: capitalize;
+color: var(--Jaska);
+}
+.asish2s{
+    font-family: Rubik;
+font-weight: 500;
+font-size: 36px;
+line-height: 30px;
+letter-spacing: 0%;
+text-transform: capitalize;
+color: var(--satoor);
+}
+.asisota{
+    margin: 0 auto;
+    padding-top: 50px;
+    display: flex;
+    gap: 48px;
+}
+.asoth2{
+    font-family: Rubik;
+font-weight: 400;
+font-size: 24px;
+line-height: 30px;
+letter-spacing: 0%;
+opacity: 0.9;
+}
+.asisfarzand{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+.asisnev{
+    display: flex;
+    gap: 10px;
+}
+.asnevp{
+    font-family: Rubik;
+font-weight: 300;
+font-size: 18px;
+line-height: 30px;
+letter-spacing: 0%;
+opacity: 0.9;
+}
+.asnevbt{
+    font-size: 24px;
+    width: 79px;
+height: 33px;
+border-top-left-radius: 20px;
+border-top-right-radius: 20px;
+border-bottom-left-radius: 20px;
+border: none;
+color: white;
+background-color: var(--satoor);
+}

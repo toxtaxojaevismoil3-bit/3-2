@@ -1,0 +1,42 @@
+.atenota{
+    display: flex;
+    gap: 20px;
+    padding-top: 162px;
+    margin: 0 auto;
+    width: 1,174px;
+}
+.atenspfar{
+    color: var(--satoor);
+    font-family: Rubik;
+font-weight: 500;
+font-size: 36px;
+line-height: 50px;
+letter-spacing: 0%;
+text-transform: capitalize;
+
+}
+.atenfar1{
+    width: 538px;
+    padding-top: 119px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.atenh2far{
+    color: var(--Jaska);
+    font-family: Rubik;
+font-weight: 500;
+font-size: 36px;
+line-height: 50px;
+letter-spacing: 0%;
+text-transform: capitalize;
+}
+.atenp{
+    font-family: Rubik;
+font-weight: 400;
+font-size: 20px;
+line-height: 30px;
+letter-spacing: 0%;
+color: var(--Jaska);
+width: 538px;
+}
